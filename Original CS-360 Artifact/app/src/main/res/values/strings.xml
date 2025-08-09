@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">CS360Project - Haddy Farhat</string>
+    <string name="existing_account">Already have an account? <font fgcolor="#FF4169E1">Login</font></string>
+    <string name="no_account">Don\'t have an account? <font fgcolor="#FF4169E1">Create One</font></string>
+    <string name="login_username"><b>username</b></string>
+    <string name="login_password"><b>password</b></string>
+    <string name="login_confirm_password"><b>confirm password</b></string>
+    <string name="forgot_password"><u><font fgcolor="#FF4169E1">Forgot Password?</font></u></string>
+    <string name="register">REGISTER</string>
+    <string name="login">LOGIN</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="inventory_title"><b>Inventory</b></string>
+    <string name="account_icon">Account</string>
+    <string name="search_icon">Search</string>
+    <string name="add_item">Add a new inventory item</string>
+    <string name="item_image">Item Image</string>
+    <string name="more_options">More Options</string>
+    <string name="sms_toggle"><b>Enable SMS Notifications</b></string>
+    <string name="stock_option"><b>Minimum Stock To Notify</b></string>
+    <string name="logout"><b>LOG OUT</b></string>
+    <string name="stock_minimum">0</string>
+    <string name="welcome_title"><b>Welcome</b>\n<font size="16"> Please configure your settings</font></string>
+    <string name="continue_button"><b>CONTINUE</b></string>
+    <string name="submit_button"><b>SUBMIT</b></string>
+    <string name="item_name_hint"><b>item name</b></string>
+    <string name="item_quantity_hint"><b>item quantity</b></string>
+    <string name="item_value_hint"><b>item value</b></string>
+    <string name="delete_button"><b>delete stock item</b></string>
+</resources>

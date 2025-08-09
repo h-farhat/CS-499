@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/blue"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:title="Item Management" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center"
+            android:showDividers="middle"
+            android:divider="@drawable/small_divider"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/itemImage"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:contentDescription="@string/item_image"
+                android:src="@drawable/no_image"/>
+
+            <EditText
+                android:id="@+id/itemName"
+                android:layout_width="250dp"
+                android:layout_height="36dp"
+                android:background="@drawable/edit_text_back"
+                android:inputType="text"
+                android:padding="8dp"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:hint="@string/item_name_hint"/>
+
+            <EditText
+                android:id="@+id/itemQuantity"
+                android:layout_width="250dp"
+                android:layout_height="36dp"
+                android:background="@drawable/edit_text_back"
+                android:inputType="number"
+                android:padding="8dp"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:hint="@string/item_quantity_hint"/>
+
+            <EditText
+                android:id="@+id/itemValue"
+                android:layout_width="250dp"
+                android:layout_height="36dp"
+                android:background="@drawable/edit_text_back"
+                android:inputType="numberDecimal"
+                android:padding="8dp"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:hint="@string/item_value_hint"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/submit_button"
+                    android:layout_width="200dp"
+                    android:layout_height="42dp"
+                    android:backgroundTint="#4169E1"
+                    android:text="@string/submit_button" />
+
+                <ImageButton
+                    android:id="@+id/deleteButton"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:contentDescription="@string/delete_button"
+                    android:layout_gravity="center"
+                    android:src="@drawable/delete"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:visibility="visible"
+                    app:tint="#BF000000" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
